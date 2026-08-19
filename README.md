@@ -42,4 +42,4 @@ HTML, CSS, JavaScript, and jQuery projects including interactive text manipulati
 ## 📫 Contact
 
 * **Email:** [wadee.lubbadeh.cs@gmail.com](mailto:wadee.lubbadeh.cs@gmail.com)
-* **LinkedIn:** Add your LinkedIn URL here
+* **LinkedIn:** linkedin.com/in/wadee-lubbadeh-97854715a
